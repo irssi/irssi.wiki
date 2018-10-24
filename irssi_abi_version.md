@@ -14,3 +14,18 @@
 | 1.0.7 | 7 |
 | 1.1.0 | 13 |
 | 1.1.1 | 13 |
+
+<!-- to regenerate this table, run the following command inside your Irssi git clone:
+
+for tag in $(git tag); do
+    echo "| $tag | $(
+        git show ${tag}:src/common.h \
+        | awk '$2 == "IRSSI_ABI_VERSION" {
+            print $3
+        }'
+    ) |";
+done \
+| sort --version-sort \
+| grep -v -- '-\||  |'
+
+-->
