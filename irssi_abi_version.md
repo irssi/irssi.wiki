@@ -14,6 +14,7 @@
 | 1.0.7 | 7 |
 | 1.1.0 | 13 |
 | 1.1.1 | 13 |
+| 1.1.2 | 13 |
 
 <!-- to regenerate this table, run the following command inside your Irssi git clone:
 
