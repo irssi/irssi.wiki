@@ -12,10 +12,14 @@
 | 1.0.5 | 7 |
 | 1.0.6 | 7 |
 | 1.0.7 | 7 |
+| 1.0.8 | 7 |
 | 1.1.0 | 13 |
 | 1.1.1 | 13 |
 | 1.1.2 | 13 |
+| 1.1.3 | 13 |
 | 1.2.0 | 20 |
+| 1.2.1 | 20 |
+| 1.2.2 | 20 |
 
 <!-- to regenerate this table, run the following command inside your Irssi git clone:
 
