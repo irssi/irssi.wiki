@@ -1,4 +1,4 @@
-Here is a basic .dir-locals.el to configure simple indentation:
+Here is a basic `.dir-locals.el` to configure simple indentation:
 
 ```elisp
 ((c-mode . ((c-file-style . "linux")
