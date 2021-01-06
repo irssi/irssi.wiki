@@ -2,6 +2,8 @@ New code should be formatted according to .clang-format file before committing i
 
 It can be installed with `apt install clang-format` or `zypper in clang-tools`
 
+**Only** the modified code should be reformatted using clang-format, otherwise the code diff files get impossible to review. Use `git-clang-format` to do this (see below).
+
 
 ## Checking XS files
 
